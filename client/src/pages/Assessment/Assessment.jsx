@@ -55,13 +55,15 @@ function Assessment() {
   }
 
   try {
-    await axios.post("http://localhost:5000/api/assessments", {
-      userId: user._id,
-      score,
-      career: "Career Assessment",
-      skills: [],
-    });
-
+    await axios.post(
+  "https://smart-career-guidance-platform.onrender.com/api/assessments",
+  {
+    userId: user._id,
+    score,
+    career: "Career Assessment",
+    skills: [],
+  }
+);
     navigate("/result", {
       state: {
         score,

@@ -22,9 +22,9 @@ function Login() {
 
     try {
       const res = await axios.post(
-        "http://localhost:5000/api/auth/login",
-        formData
-      );
+  "https://smart-career-guidance-platform.onrender.com/api/auth/login",
+  formData
+);
 
       // Save token
       localStorage.setItem("token", res.data.token);
@@ -39,8 +39,12 @@ function Login() {
       navigate("/dashboard");
 
     } catch (err) {
-      alert(err.response?.data?.message || "Login Failed");
-    }
+  console.log(err);
+  console.log(err.response);
+  console.log(err.response?.data);
+
+  alert(JSON.stringify(err.response?.data || err.message));
+}
   };
 
   return (

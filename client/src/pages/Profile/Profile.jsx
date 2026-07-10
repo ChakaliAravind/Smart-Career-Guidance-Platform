@@ -27,8 +27,8 @@ function Profile() {
   const fetchProfile = async () => {
     try {
       const res = await axios.get(
-        `http://localhost:5000/api/auth/profile/${loggedUser._id}`
-      );
+  `https://smart-career-guidance-platform.onrender.com/api/auth/profile/${loggedUser._id}`
+);
 
       setProfile({
         name: res.data.fullName,
@@ -55,13 +55,13 @@ function Profile() {
 
     try {
       const res = await axios.put(
-        `http://localhost:5000/api/auth/profile/${loggedUser._id}`,
-        {
-          college: educationParts[0] || "",
-          branch: educationParts[1] || "",
-          year: educationParts.slice(2).join(" ") || "",
-        }
-      );
+  `https://smart-career-guidance-platform.onrender.com/api/auth/profile/${loggedUser._id}`,
+  {
+    college: educationParts[0] || "",
+    branch: educationParts[1] || "",
+    year: educationParts.slice(2).join(" ") || "",
+  }
+);
 
       localStorage.setItem("user", JSON.stringify(res.data.user));
 

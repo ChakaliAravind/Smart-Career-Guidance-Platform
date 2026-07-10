@@ -26,13 +26,13 @@ function Register() {
 
     try {
       const res = await axios.post(
-        "http://localhost:5000/api/auth/register",
-        {
-          fullName: formData.fullName,
-          email: formData.email,
-          password: formData.password,
-        }
-      );
+  "https://smart-career-guidance-platform.onrender.com/api/auth/register",
+  {
+    fullName: formData.fullName,
+    email: formData.email,
+    password: formData.password,
+  }
+);
 
       alert(res.data.message);
 
