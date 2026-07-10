@@ -1,0 +1,2 @@
+Smart Adaptive Learning and Career Guidance Platform with Skill Gap Analytics
+This is my MCA final year project.

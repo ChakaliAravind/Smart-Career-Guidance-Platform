@@ -1,0 +1,34 @@
+.footer{
+    background:#1E3A8A;
+    color:white;
+    padding:50px 60px 20px;
+}
+
+.footer-content{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:40px;
+    margin-bottom:30px;
+}
+
+.footer-section h2,
+.footer-section h3{
+    margin-bottom:15px;
+}
+
+.footer-section p{
+    margin:8px 0;
+    color:#dbeafe;
+    line-height:1.6;
+}
+
+.footer hr{
+    border:none;
+    border-top:1px solid rgba(255,255,255,0.2);
+    margin:20px 0;
+}
+
+.copyright{
+    text-align:center;
+    color:#cbd5e1;
+}
