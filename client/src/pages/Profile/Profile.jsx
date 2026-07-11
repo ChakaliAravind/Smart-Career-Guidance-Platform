@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
+import { API_URL } from "../../config";
 import {
   FaUser,
   FaEnvelope,
@@ -27,7 +28,7 @@ function Profile() {
   const fetchProfile = async () => {
     try {
       const res = await axios.get(
-  `https://smart-career-guidance-platform.onrender.com/api/auth/profile/${loggedUser._id}`
+  `${API_URL}/api/auth/profile/${loggedUser._id}`
 );
 
       setProfile({
@@ -54,8 +55,8 @@ function Profile() {
     const educationParts = profile.education.split(" ");
 
     try {
-      const res = await axios.put(
-  `https://smart-career-guidance-platform.onrender.com/api/auth/profile/${loggedUser._id}`,
+     const res = await axios.put(
+  `${API_URL}/api/auth/profile/${loggedUser._id}`,
   {
     college: educationParts[0] || "",
     branch: educationParts[1] || "",

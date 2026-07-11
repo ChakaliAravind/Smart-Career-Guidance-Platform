@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import questions from "../../data/questions";
 import axios from "axios";
+import { API_URL } from "../../config";
 
 function Assessment() {
   const [currentQuestion, setCurrentQuestion] = useState(0);
@@ -55,8 +56,7 @@ function Assessment() {
   }
 
   try {
-    await axios.post(
-  "https://smart-career-guidance-platform.onrender.com/api/assessments",
+    await axios.post(`${API_URL}/api/assessments`,
   {
     userId: user._id,
     score,
