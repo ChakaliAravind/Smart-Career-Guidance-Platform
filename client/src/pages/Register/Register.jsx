@@ -1,5 +1,6 @@
 import { useState } from "react";
 import axios from "axios";
+import { API_URL } from "../../config";
 
 function Register() {
   const [formData, setFormData] = useState({
@@ -26,7 +27,7 @@ function Register() {
 
     try {
       const res = await axios.post(
-  "https://smart-career-guidance-platform.onrender.com/api/auth/register",
+  `${API_URL}/api/auth/register`,
   {
     fullName: formData.fullName,
     email: formData.email,

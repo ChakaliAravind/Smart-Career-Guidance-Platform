@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
+import { API_URL } from "../../config";
 
 function Login() {
   const navigate = useNavigate();
@@ -22,7 +23,7 @@ function Login() {
 
     try {
       const res = await axios.post(
-  "https://smart-career-guidance-platform.onrender.com/api/auth/login",
+  `${API_URL}/api/auth/login`,
   formData
 );
 
